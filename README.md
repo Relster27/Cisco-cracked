@@ -14,3 +14,6 @@
 - Kira-kira sebelum dipatch instruction asm-nya seperti -> `TEST AL, AL`
 - Patch jadi `MOV AL, 1`. Tujuannya biar if branch checknya tidak dieksekusi
 - Export patched binary dan rerun Cisco
+
+> Binary yang sudah dipatch ada di `bin/PacketTracer-cracked.exe` \
+> Make sure library (dll) yang dipakai berada satu direktori dengan binarynya biar tidak error dependency.
