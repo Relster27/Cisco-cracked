@@ -1,0 +1,17 @@
+# IDA database/generated files
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.i64
+
+# Python
+__pycache__/
+*.pyc
+.env/
+env/
+venv/
+
+# Large Packet Tracer runtime dependency
+bin/Qt5WebEngineCore.dll
